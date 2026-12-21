@@ -12,20 +12,20 @@
 <meta property="og:type" content="website"/><meta property="og:url" content="https://mrdouglasbarbosa-creator.github.io/residencial-metropolitano/"/><meta property="og:image" content="https://mrdouglasbarbosa-creator.github.io/residencial-metropolitano/og-image.jpg"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta name="twitter:card" content="summary_large_image"/>
 <style>
 :root{
-  --navy:#0a2342; --navy2:#123a6b; --navy-deep:#061831;
-  --gold:#c9a86a; --gold-ink:#7a5c22;
-  --bg:#f4f7f9; --card:#ffffff; --ink:#12202e; --muted:#5a6b7a; --line:#dbe4ea;
-  --zap:#1faa55; --zap-ink:#ffffff;
-  --renda-bg:#eef4fb; --renda-ink:#0a2342;
-  --chip-bg:#ffffff; --chip-on:#0a2342;
-  --shadow:0 10px 28px -12px rgba(10,35,66,.22), 0 2px 6px -2px rgba(10,35,66,.08);
+  --navy:#14213D; --navy2:#1B2C4E; --navy-deep:#0C1424;
+  --gold:#93A3BC; --gold-ink:#44536B;
+  --bg:#F4EDE0; --card:#FFFDF7; --ink:#14213D; --muted:#5a6b7a; --line:#E2D9C6;
+  --zap:#FF6B57; --zap-ink:#FFFDF7;
+  --renda-bg:#EFE6D2; --renda-ink:#14213D;
+  --chip-bg:#FFFDF7; --chip-on:#14213D;
+  --shadow:0 10px 28px -12px rgba(20,33,61,.22), 0 2px 6px -2px rgba(20,33,61,.08);
 }
 @media (prefers-color-scheme: dark){
   :root{
-    --bg:#0b1622; --card:#122739; --ink:#eef3f6; --muted:#a9bcc9; --line:#24384c;
-    --renda-bg:#0d2c52; --renda-ink:#dbe9fb;
-    --chip-bg:#122739; --chip-on:#c9a86a;
-    --gold-ink:#e3cd96;
+    --bg:#0C1424; --card:#16263F; --ink:#F4EDE0; --muted:#a9bcc9; --line:#2A3D5E;
+    --renda-bg:#1B2C4E; --renda-ink:#F4EDE0;
+    --chip-bg:#16263F; --chip-on:#93A3BC;
+    --gold-ink:#C7D0DE;
     --shadow:0 10px 28px -12px rgba(0,0,0,.5);
   }
 }
@@ -41,12 +41,12 @@ a{color:inherit}
 /* ---------- HERO ---------- */
 .hero{position:relative;color:#fff;overflow:hidden;background:var(--navy-deep);display:flex;align-items:flex-end;min-height:88vh}
 .hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,24,49,.28) 0%,rgba(6,24,49,.62) 46%,rgba(6,24,49,.93) 82%,var(--navy-deep) 100%)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,20,36,.28) 0%,rgba(12,20,36,.62) 46%,rgba(12,20,36,.93) 82%,var(--navy-deep) 100%)}
 .hero .wrap{position:relative;z-index:1;width:100%}
 .hero-in{display:flex;gap:28px;align-items:center;padding:120px 0 30px}
 .hero-txt{flex:1;min-width:0}
-.hero-kicker{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);background:rgba(6,24,49,.55);border:1px solid rgba(201,168,106,.55);border-radius:999px;padding:6px 12px;margin-bottom:16px}
-.hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:clamp(1.9rem,5.4vw,3rem);line-height:1.12;margin:0 0 12px;text-shadow:0 2px 18px rgba(6,24,49,.45)}
+.hero-kicker{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);background:rgba(12,20,36,.55);border:1px solid rgba(244,237,224,.55);border-radius:999px;padding:6px 12px;margin-bottom:16px}
+.hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:clamp(1.9rem,5.4vw,3rem);line-height:1.12;margin:0 0 12px;text-shadow:0 2px 18px rgba(12,20,36,.45)}
 .hero h1 em{font-style:normal;color:var(--gold)}
 .hero p.lead{font-size:clamp(1rem,2.6vw,1.15rem);line-height:1.55;margin:0 0 20px;color:#dbe6f2;max-width:34rem}
 .hero-cta{display:flex;flex-wrap:wrap;gap:10px}
@@ -76,7 +76,7 @@ a{color:inherit}
 .passos-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
 .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
 .passo .n{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;font-size:.95rem;margin-bottom:10px}
-@media (prefers-color-scheme: dark){.passo .n{background:var(--gold);color:#12202e}}
+@media (prefers-color-scheme: dark){.passo .n{background:var(--gold);color:#14213D}}
 .passo h3{margin:0 0 6px;font-size:1rem}
 .passo p{margin:0;color:var(--muted);font-size:.92rem;line-height:1.5}
 
@@ -91,7 +91,7 @@ a{color:inherit}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .chip{min-height:40px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--chip-bg);color:var(--ink);font-size:.95rem;font-weight:600;cursor:pointer}
 .chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
-@media (prefers-color-scheme: dark){.chip[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#12202e}}
+@media (prefers-color-scheme: dark){.chip[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#14213D}}
 .contagem{margin:14px 2px 0;color:var(--muted);font-size:.95rem}
 .contagem strong{color:var(--ink)}
 
@@ -118,8 +118,8 @@ a{color:inherit}
 .spec dt{font-size:.74rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
 .spec dd{margin:0;font-size:.98rem;font-weight:600;line-height:1.35}
 .spec.full{grid-column:1/-1}
-.pill{display:inline-block;font-size:.78rem;font-weight:700;border-radius:999px;padding:3px 10px;margin-left:6px;vertical-align:middle;background:#e7f6ec;color:#0d6b33}
-.pill.soon{background:#fdf3d7;color:#7a5c00}
+.pill{display:inline-block;font-size:.78rem;font-weight:700;border-radius:999px;padding:3px 10px;margin-left:6px;vertical-align:middle;background:#14213D;color:#F4EDE0}
+.pill.soon{background:#EFE6D2;color:#44536B}
 .pill.far{background:var(--renda-bg);color:var(--renda-ink)}
 @media (prefers-color-scheme: dark){
   .pill{background:#123c24;color:#8fe3ae}.pill.soon{background:#4a3a08;color:#f2d67c}
@@ -142,7 +142,21 @@ footer .aviso{background:var(--card);border:1px solid var(--line);border-radius:
 footer a{color:var(--gold-ink);font-weight:600}
 .fab{position:fixed;right:16px;bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:30;display:inline-flex;align-items:center;gap:9px;background:var(--zap);color:#fff;font-weight:800;font-size:1rem;text-decoration:none;border-radius:999px;padding:14px 20px;box-shadow:0 14px 30px -8px rgba(20,120,60,.55);min-height:52px}
 </style>
-</head>
+<style>
+/* Paleta 60/30/10 (20/12/2026): marinho + creme, coral só no CTA */
+.btn-zap,.fab{background:#FF6B57;color:#14213D}
+.hero-kicker{color:#F4EDE0;border-color:rgba(244,237,224,.55)}
+.hero h1 em{color:#F4EDE0}
+.hero-photo img,.cta-final img{border-color:#F4EDE0}
+.passo .n{background:#14213D;color:#F4EDE0}
+.campo input:focus,.campo select:focus{outline-color:#14213D}
+.chip[aria-pressed="true"]{background:#14213D;border-color:#14213D;color:#F4EDE0}
+@media (prefers-color-scheme: dark){
+ .passo .n{background:#F4EDE0;color:#14213D}
+ .campo input:focus,.campo select:focus{outline-color:#F4EDE0}
+ .chip[aria-pressed="true"]{background:#F4EDE0;border-color:#F4EDE0;color:#14213D}
+}
+</style></head>
 <body>
 
 <header class="hero">
